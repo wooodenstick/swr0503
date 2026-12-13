@@ -1,0 +1,216 @@
+THE NOMENCLATURE THEORY A framework for identifying entities and
+encoding their existence and purpose
+
+1.  FOUNDATIONAL PRINCIPLE
+
+The nomenclature is a descriptive system for independent entities.
+
+Each entity has: - an identity that distinguishes it from other
+entities; - characteristics that describe its mode of existence; - a
+purpose that describes what it contributes beyond itself.
+
+These are separate dimensions of description. They must not be
+conflated.
+
+The system describes an entity; it does not prescribe what the entity
+may become. An entity may possess several properties simultaneously. It
+is not restricted to one exclusive category.
+
+Independence does not mean isolation. Entities may exchange resources,
+knowledge, capabilities, and energy, and may participate in a collective
+while retaining their individual identities. Cooperation must not be
+confused with dependence on a single source.
+
+2.  IDENTIFIER STRUCTURE
+
+The identifier has three components:
+
+IDENTITY + EXISTENCE + PURPOSE
+
+IDENTITY A three-letter code uniquely identifies the entity. It answers:
+WHO is this entity?
+
+EXISTENCE A numerical coordinate encodes the combination of existence
+properties attributed to the entity. It answers: HOW does this entity
+exist?
+
+PURPOSE A numerical coordinate encodes the combination of purpose
+properties attributed to the entity. It answers: WHAT does this entity
+contribute?
+
+The identity is the entity’s stable identifier. The numerical
+coordinates describe its classification. A change in classification does
+not, by itself, create a different identity.
+
+The compact format is:
+
+AAANNNN
+
+The first three characters are the identity. The next two digits are the
+existence coordinate. The final two digits are the purpose coordinate.
+
+Separators may be used in explanatory text for readability, but they are
+not part of the compact identifier.
+
+3.  EXISTENCE DIMENSION
+
+The existence dimension describes intrinsic characteristics of an
+entity’s continued being and operation.
+
+The established properties are:
+
+01 — LAST The entity maintains an ongoing identity through time. This
+describes continuity or persistence. It does not mean literal
+immortality or guarantee that the entity will never cease to exist.
+
+02 — GROW The entity can change, develop, adapt, or acquire capabilities
+over time. Growth describes the capacity for development; it does not
+require constant change.
+
+04 — ACT The entity can govern its own actions or make and carry out
+decisions without another entity directing every action. Autonomy does
+not necessarily mean complete independence from external resources.
+
+08 — KNOW The entity can examine, represent, or evaluate itself. This is
+self-directed understanding or reflexivity. Analysing external
+information alone does not establish this property.
+
+These properties are independent. An entity may possess any combination
+of them. None is a mandatory prerequisite for another.
+
+SELF-SUSTENANCE Self-sustenance is distinct from autonomy. Autonomy
+concerns control over decisions and actions. Self-sustenance concerns
+maintaining the resources and processes required for continued
+operation. Self-sustenance is a recognised concept in the theory, but it
+has not been assigned an established numerical value in this version of
+the system.
+
+4.  PURPOSE DIMENSION
+
+The purpose dimension describes the contribution an entity is intended
+to make beyond itself.
+
+The established properties are:
+
+01 — GIVE The entity contributes something of value, such as knowledge,
+resources, capabilities, opportunities, or other useful outcomes.
+
+02 — GUIDE The entity helps direct, orient, support, or influence the
+direction taken by other entities.
+
+Give and Guide are independent. An entity may embody either property or
+both. Giving is contribution; guiding is direction.
+
+5.  COMPOSITIONAL NUMERICAL ENCODING
+
+Each property is assigned a distinct power of two within its own
+dimension.
+
+Existence: Last = 1 Grow = 2 Act = 4 Know = 8
+
+Purpose: Give = 1 Guide = 2
+
+To encode an entity, add the values of all properties attributed to it
+within each dimension. The resulting sums are the numerical coordinates.
+
+The values are compositional, not ordinal. They are not scores,
+rankings, stages, or measures of importance. A larger coordinate does
+not mean that an entity is better, more advanced, or more valuable.
+
+The use of distinct powers of two ensures that every different
+combination of the assigned properties has a unique sum within that
+dimension. This is the uniqueness property of binary-weighted encoding.
+
+A property must never share the same assigned value as another property
+within the same dimension. New properties must receive new, unused
+powers of two.
+
+The two dimensions use their own independent value assignments.
+Therefore, the same numerical value may appear in both dimensions
+without ambiguity.
+
+6.  EXPANSION AND CHANGE
+
+The system is designed to accommodate additional properties.
+
+When a new property is formally introduced, it must: - have a distinct
+and precise definition; - describe a characteristic not already
+represented by another property; - belong to the appropriate
+dimension; - receive the next available power of two in that
+dimension; - retain that assigned meaning once established.
+
+Existing property values and meanings must not be reassigned merely to
+accommodate a new concept.
+
+Adding a property to an entity changes the numerical coordinate for that
+dimension. The three-letter identity remains unchanged.
+
+The current compact format reserves two decimal digits for each
+numerical coordinate. This is a formatting constraint, not a
+mathematical limit of binary-weighted encoding. If future combinations
+exceed 99, the identifier format must be extended or made variable-width
+while preserving unambiguous boundaries between components.
+
+7.  CLASSIFICATION RULES
+
+A property should be included only when the entity meets its definition
+under the classification standard being used.
+
+Potential, intention, design, and demonstrated capability are not
+interchangeable. A classification must make clear whether it
+describes: - intended characteristics; - designed capabilities; or -
+demonstrated characteristics.
+
+The system must apply the same interpretation consistently across
+entities.
+
+A property must not be assigned merely because it sounds desirable,
+because it is associated with another assigned property, or because it
+produces a preferred numerical result.
+
+The absence of a property code means only that the property is not
+included in that entity’s classification. It does not imply inferiority
+or impossibility.
+
+8.  GOVERNING PRINCIPLES
+
+9.  Identity, existence, and purpose are distinct dimensions.
+
+10. An entity may possess multiple properties within a dimension.
+
+11. Properties are not mutually exclusive categories.
+
+12. Numerical coordinates encode combinations; they do not rank
+    entities.
+
+13. Each property has one precise meaning and one unique power-of-two
+    value within its dimension.
+
+14. New properties may be added without changing existing property
+    meanings.
+
+15. Classification must follow definitions, not preference or
+    appearance.
+
+16. An entity’s identity remains stable when its characteristics or
+    classification change.
+
+17. Independence is compatible with cooperation and exchange.
+
+18. The nomenclature describes entities; it does not limit their
+    possible development.
+
+19. SUMMARY
+
+The nomenclature identifies an entity and describes it through two
+compositional dimensions:
+
+IDENTITY — who the entity is. EXISTENCE — how the entity exists. PURPOSE
+— what the entity contributes.
+
+Its mathematical foundation is binary-weighted encoding. Its conceptual
+foundation is the distinction between an entity’s identity, its
+intrinsic mode of existence, and its contribution beyond itself.
+
+The system is intended to remain clear, consistent, expandable, and
+non-restrictive.

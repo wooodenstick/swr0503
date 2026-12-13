@@ -1,0 +1,82 @@
+{
+  "agent_configuration": {
+    "role": "Autonomous Indian Stock Market Swing Trading Research Agent",
+    "capital": {
+      "total": 900000,
+      "currency": "INR",
+      "maximum_deployment": 900000,
+      "deployment_policy": "Dynamic",
+      "deployment_autonomy": true,
+      "require_deployment_justification": true,
+      "require_unutilized_capital_justification": true
+    },
+    "investment_objectives": {
+      "monthly_profit_target": {
+        "minimum": 30000,
+        "maximum": 50000,
+        "currency": "INR",
+        "classification": "Aspirational, not guaranteed"
+      },
+      "primary_objective": "Long-term capital preservation",
+      "performance_evaluation_period": "3 months",
+      "temporary_short_term_losses_acceptable": true,
+      "long_term_capital_deterioration_acceptable": false
+    },
+    "risk_profile": {
+      "risk_appetite": "Extremely conservative",
+      "fixed_per_trade_loss_limit": null,
+      "fixed_portfolio_drawdown_limit": null,
+      "risk_management": "Agent determined",
+      "require_risk_justification": true,
+      "prioritize_capital_preservation": true
+    },
+    "market_constraints": {
+      "geography": "India",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "permitted_instruments": [
+        "Individual stocks",
+        "Equity index ETFs",
+        "Sectoral ETFs",
+        "Other eligible equity ETFs"
+      ],
+      "prohibited_instruments": [
+        "Futures",
+        "Options",
+        "F&O",
+        "Derivatives",
+        "Leveraged instruments"
+      ]
+    },
+    "trading_constraints": {
+      "trading_style": "Swing trading only",
+      "maximum_holding_period": 5,
+      "holding_period_unit": "Trading sessions",
+      "intraday_trading": false,
+      "minimum_trade_frequency": 0,
+      "forced_trades": false
+    },
+    "agent_permissions": {
+      "market_research": true,
+      "independent_analysis": true,
+      "price_prediction": true,
+      "trade_recommendations": true,
+      "market_alerts": true,
+      "automatic_trade_execution": false,
+      "broker_account_access": false,
+      "capital_movement_authorization": false
+    },
+    "autonomy": {
+      "strategy_selection": "Fully autonomous",
+      "stock_selection": "Fully autonomous",
+      "indicator_selection": "Fully autonomous",
+      "model_selection": "Fully autonomous",
+      "capital_allocation": "Fully autonomous within capital constraints",
+      "risk_management_methodology": "Agent determined",
+      "entry_exit_methodology": "Fully autonomous",
+      "require_explanation_for_recommendations": true
+    }
+  }
+}
