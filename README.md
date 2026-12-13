@@ -110,6 +110,22 @@ Canonical columns are `symbol,date,open,high,low,close,volume` (plus optional
 may be `YYYY-MM-DD`, `DD-MM-YYYY`, `DD/MM/YYYY`, `DD-Mon-YYYY`, or an ISO
 datetime. Full details: [`data/README.md`](data/README.md).
 
+### Optional: free NSE EOD importer
+
+`scripts/import_nse_bhavcopy.py` is a separate, network-using helper. It downloads
+official NSE UDiFF cash-market bhavcopies, filters the current NIFTY 50, adjusts
+bonus/split events inside the window, and writes one canonical CSV. The engine
+itself still makes no network calls.
+
+```powershell
+python scripts/import_nse_bhavcopy.py --end 2026-12-11 --sessions 72 `
+  --out data/incoming/nifty50_20261211.csv
+```
+
+It requires no API key and no paid data. The generated CSV and provenance sidecar
+stay in gitignored `data/incoming/`. Current index membership is applied across
+the whole window, so the history is not point-in-time constituent data.
+
 ## One command
 
 ```powershell

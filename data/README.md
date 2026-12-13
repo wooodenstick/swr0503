@@ -80,6 +80,21 @@ The default `config/run.example.json` uses
 `data/fixtures/ohlcv_FICTIONAL_demo_2025.csv`, so a fresh checkout can run the
 whole pipeline without buying data.
 
+## Optional free NSE bhavcopy importer
+
+`scripts/import_nse_bhavcopy.py` downloads official NSE UDiFF cash-market files
+and writes a canonical CSV for the current NIFTY 50. It is outside the offline
+engine, needs no API key, and applies bonus/split adjustments for events inside
+the requested window.
+
+```powershell
+python scripts/import_nse_bhavcopy.py --end 2026-12-11 --sessions 72 `
+  --out data/incoming/nifty50_20261211.csv
+```
+
+The resulting CSV and its `_provenance.json` sidecar are gitignored. Current index
+membership is used for the whole history, so this is not point-in-time data.
+
 ## Running with your own CSV
 
 Keep the file in `data/incoming/` (gitignored), point the run configuration at
