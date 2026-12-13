@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "universe_id": "demo-fixture-3-symbols",
+  "data_file": "data/fixtures/ohlcv_FICTIONAL_demo_2025.csv",
+  "benchmark_file": null,
+  "risk_limits": "config/risk_limits.json",
+  "max_staleness_days": 4,
+  "instruments": {
+    "AAA": {
+      "sector": "Capital Goods",
+      "correlation_group": "industrials",
+      "avg_daily_turnover_inr": 50000000
+    },
+    "BBB": {
+      "sector": "Consumer Staples",
+      "correlation_group": "defensives",
+      "avg_daily_turnover_inr": 25000000
+    },
+    "CCC": {
+      "sector": "Information Technology",
+      "correlation_group": "cyclicals",
+      "avg_daily_turnover_inr": 15000000
+    }
+  }
+}

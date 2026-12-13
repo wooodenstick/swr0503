@@ -75,3 +75,20 @@ the research date (default limit: 4 days).
 `data/fixtures/` holds **explicitly fictional** data for tests and sample runs.
 Fixture file names must contain `FICTIONAL`; the loader refuses otherwise, so a
 synthetic file can never be mistaken for real market data.
+
+The default `config/run.example.json` uses
+`data/fixtures/ohlcv_FICTIONAL_demo_2025.csv`, so a fresh checkout can run the
+whole pipeline without buying data.
+
+## Running with your own CSV
+
+Keep the file in `data/incoming/` (gitignored), point the run configuration at
+it, and pass a research date:
+
+```powershell
+python -m swr0503 run --data-file data/incoming/bhavcopy.csv --as-of 2025-04-10
+```
+
+Use `--risk-limits PATH` to select a different limits file and `--now` to freeze
+the clock for a reproducible report. See the top-level `README.md` for all
+options and exit codes.
