@@ -33,6 +33,7 @@ from swr0503.decision.models import (
     DataQuality,
     DecisionBundle,
     DecisionResult,
+    Exclusion,
     MarketAssessment,
     Rejection,
     RiskSummary,
@@ -333,6 +334,16 @@ def _evaluation_rejection(rejection: CandidateRejection) -> Rejection:
     )
 
 
+def _exclusions(discovery: DiscoveryResult) -> tuple[Exclusion, ...]:
+    return tuple(
+        Exclusion(
+            symbol=skip.symbol,
+            reason=f"{skip.reason_code}: {skip.detail}",
+        )
+        for skip in discovery.skipped
+    )
+
+
 # --- assembly -----------------------------------------------------------------
 
 
@@ -530,6 +541,7 @@ def assemble(
                 "Fix the data source; do not act on this run.",
                 "SWR0503 is decision-support only and never executes trades.",
             ),
+            excluded=_exclusions(discovery),
             declared_symbols=discovery.declared_symbols,
             evaluated_symbols=discovery.evaluated_symbols,
             coverage_pct=discovery.coverage_pct,
@@ -586,6 +598,7 @@ def assemble(
                 "Take no action on this run.",
                 "Supplying a usable benchmark and a broader universe improves the market context.",
             ),
+            excluded=_exclusions(discovery),
             declared_symbols=discovery.declared_symbols,
             evaluated_symbols=discovery.evaluated_symbols,
             coverage_pct=discovery.coverage_pct,
@@ -632,6 +645,7 @@ def assemble(
                 "Take no action on this run.",
                 "Monitor the declared universe for a new baseline setup.",
             ),
+            excluded=_exclusions(discovery),
             declared_symbols=discovery.declared_symbols,
             evaluated_symbols=discovery.evaluated_symbols,
             coverage_pct=discovery.coverage_pct,
@@ -801,6 +815,7 @@ def assemble(
         uncertainties=uncertainties,
         data_quality=data_quality,
         next_actions=tuple(next_actions),
+        excluded=_exclusions(discovery),
         declared_symbols=discovery.declared_symbols,
         evaluated_symbols=discovery.evaluated_symbols,
         coverage_pct=discovery.coverage_pct,

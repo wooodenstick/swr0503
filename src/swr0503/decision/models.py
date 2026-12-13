@@ -51,6 +51,12 @@ class Rejection:
 
 
 @dataclass(frozen=True)
+class Exclusion:
+    symbol: str
+    reason: str
+
+
+@dataclass(frozen=True)
 class TradePlan:
     plan_id: str
     candidate_id: str
@@ -117,6 +123,7 @@ class DecisionBundle:
     uncertainties: tuple[str, ...]
     data_quality: DataQuality
     next_actions: tuple[str, ...]
+    excluded: tuple[Exclusion, ...]
     declared_symbols: int
     evaluated_symbols: int
     coverage_pct: float
