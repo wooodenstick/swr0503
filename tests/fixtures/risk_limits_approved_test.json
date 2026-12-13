@@ -1,0 +1,25 @@
+{
+  "version": "TEST-ONLY",
+  "status": "approved",
+  "approved_by": "TEST FIXTURE - NOT A REAL USER APPROVAL",
+  "approved_at": "2025-01-01T00:00:00+05:30",
+  "note": "Synthetic limits used only to test the risk engine's sizing math. Never use for real trading.",
+  "capital": {
+    "total_inr": 900000,
+    "max_deployment_inr": 900000
+  },
+  "limits": {
+    "max_planned_loss_per_trade_inr": 4500,
+    "max_aggregate_open_risk_inr": 18000,
+    "max_portfolio_drawdown_inr": 45000,
+    "max_portfolio_drawdown_pct": 5,
+    "max_single_stock_allocation_inr": 90000,
+    "max_sector_allocation_inr": 180000,
+    "max_correlated_exposure_inr": 180000,
+    "min_daily_turnover_inr": 5000000,
+    "max_participation_pct": 1,
+    "loss_pause_daily_inr": 9000,
+    "loss_pause_weekly_inr": 18000,
+    "max_holding_sessions": 5
+  }
+}

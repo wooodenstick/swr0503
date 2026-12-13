@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "status": "unapproved",
+  "approved_by": null,
+  "approved_at": null,
+  "note": "Numeric hard limits are unset by design. The risk engine must DEFER every candidate until the user explicitly approves values and records approval. See RISK_CONSTITUTION.md.",
+  "capital": {
+    "total_inr": 900000,
+    "max_deployment_inr": 900000
+  },
+  "limits": {
+    "max_planned_loss_per_trade_inr": null,
+    "max_aggregate_open_risk_inr": null,
+    "max_portfolio_drawdown_inr": null,
+    "max_portfolio_drawdown_pct": null,
+    "max_single_stock_allocation_inr": null,
+    "max_sector_allocation_inr": null,
+    "max_correlated_exposure_inr": null,
+    "min_daily_turnover_inr": null,
+    "max_participation_pct": null,
+    "loss_pause_daily_inr": null,
+    "loss_pause_weekly_inr": null,
+    "max_holding_sessions": 5
+  }
+}
