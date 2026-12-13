@@ -21,7 +21,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date
-from typing import Literal
 
 from swr0503.analysis.indicators import (
     atr,
@@ -30,17 +29,7 @@ from swr0503.analysis.indicators import (
     rsi,
     sma,
 )
-from swr0503.domain import Bar, Dataset, Exchange, SetupType
-
-MeasurementKind = Literal["fact", "calculation"]
-
-
-@dataclass(frozen=True)
-class Measurement:
-    name: str
-    value: float | None
-    kind: MeasurementKind
-    method: str
+from swr0503.domain import Bar, Dataset, Exchange, Measurement, SetupType
 
 
 @dataclass(frozen=True)

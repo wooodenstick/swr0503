@@ -10,6 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from datetime import date, datetime
 from enum import Enum
+from typing import Literal
 
 SCHEMA_VERSION = "1.0.0"
 TOOL_VERSION = "0.1.0"
@@ -160,4 +161,89 @@ class Dataset:
 
     def symbols(self) -> tuple[str, ...]:
         return tuple(sorted(self.grouped()))
+
+
+@dataclass(frozen=True)
+class Measurement:
+    """A single measured or derived quantity used in analysis."""
+
+    name: str
+    value: float | None
+    kind: Literal["fact", "calculation"]
+    method: str
+
+
+@dataclass(frozen=True)
+class TargetScenario:
+    label: str
+    price: float
+    scenario: str
+
+
+@dataclass(frozen=True)
+class CostEstimate:
+    assumptions: str
+    effective_date: str
+    total_pct: float
+    per_share: float
+
+
+@dataclass(frozen=True)
+class HoldingPlan:
+    max_sessions: int
+    exit_deadline: date
+    note: str
+
+
+@dataclass(frozen=True)
+class EvidenceItem:
+    evidence_id: str
+    claim: str
+    claim_type: ClaimType
+    source_class: SourceClass
+    source_title: str
+    publisher: str | None
+    url: str | None
+    published_at: str | None
+    retrieved_at: datetime
+    verification_status: VerificationStatus
+    limitations: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Candidate:
+    """An analysis-qualified candidate. Not authorised: risk gate comes later."""
+
+    candidate_id: str
+    symbol: str
+    exchange: Exchange
+    setup: SetupType
+    session: date
+    reference_close: float
+    source_id: str
+    thesis: str
+    counterarguments: tuple[str, ...]
+    entry_low: float
+    entry_high: float
+    entry_trigger: str
+    stop: float
+    stop_rationale: str
+    targets: tuple[TargetScenario, ...]
+    costs: CostEstimate
+    net_reward_risk: float
+    net_risk_per_share: float
+    net_reward_per_share: float
+    holding: HoldingPlan
+    measurements: tuple[Measurement, ...]
+    evidence_refs: tuple[str, ...]
+    status: CandidateStatus
+    limitations: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class CandidateRejection:
+    symbol: str
+    setup: SetupType
+    reason_codes: tuple[str, ...]
+    detail: str
 
