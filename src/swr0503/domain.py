@@ -7,6 +7,8 @@ in sync: tests/test_schema.py asserts the schema is pinned to SCHEMA_VERSION.
 
 from __future__ import annotations
 
+from dataclasses import dataclass
+from datetime import date, datetime
 from enum import Enum
 
 SCHEMA_VERSION = "1.0.0"
@@ -113,3 +115,49 @@ class RejectionStage(StrEnum):
     VALIDATION = "validation"
     EVALUATE = "evaluate"
     RISK = "risk"
+
+
+@dataclass(frozen=True)
+class Bar:
+    """A single end-of-day OHLCV observation for one instrument."""
+
+    symbol: str
+    exchange: Exchange
+    session: date
+    open: float
+    high: float
+    low: float
+    close: float
+    volume: int
+    series: str | None = None
+
+
+@dataclass(frozen=True)
+class SourceMeta:
+    """Provenance for one loaded dataset."""
+
+    source_id: str
+    kind: str  # "csv" | "fixture"
+    description: str
+    retrieved_at: datetime | None
+    first_session: date | None
+    last_session: date | None
+    row_count: int
+
+
+@dataclass(frozen=True)
+class Dataset:
+    """An immutable collection of bars plus its provenance."""
+
+    source: SourceMeta
+    bars: tuple[Bar, ...]
+
+    def grouped(self) -> dict[str, tuple[Bar, ...]]:
+        groups: dict[str, list[Bar]] = {}
+        for bar in self.bars:
+            groups.setdefault(bar.symbol, []).append(bar)
+        return {symbol: tuple(rows) for symbol, rows in groups.items()}
+
+    def symbols(self) -> tuple[str, ...]:
+        return tuple(sorted(self.grouped()))
+
