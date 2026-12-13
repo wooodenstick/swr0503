@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "SWR-RPT-20250106-0001",
+  "run": {
+    "started_at": "2025-01-06T18:00:00+05:30",
+    "completed_at": "2025-01-06T18:00:02+05:30",
+    "as_of": "2025-01-06",
+    "timezone": "Asia/Kolkata",
+    "tool_version": "0.1.0",
+    "mode": "research",
+    "input_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "universe": {
+      "id": "sample",
+      "declared": 1,
+      "evaluated": 1,
+      "excluded": []
+    }
+  },
+  "market_assessment": {
+    "regime": "insufficient_data",
+    "breadth": {
+      "advances": 0,
+      "declines": 0,
+      "basis": "Synthetic fixture; no real breadth data."
+    },
+    "benchmarks": [],
+    "notes": "Synthetic sample used only to test schema validation. Not a recommendation."
+  },
+  "decision": {
+    "overall": "NO_TRADE",
+    "summary": "No qualifying setup in the synthetic sample.",
+    "next_action": "Provide documented market data and approve numeric risk limits.",
+    "confidence": "unavailable",
+    "capital_authorized": false,
+    "reason_codes": ["no_qualifying_setup"]
+  },
+  "opportunities": [],
+  "rejected": [],
+  "trade_plans": [],
+  "risk": {
+    "limits_status": "unapproved",
+    "vetoes": [
+      { "code": "risk_limits_unapproved", "scope": "portfolio" }
+    ],
+    "portfolio": {
+      "capital_inr": 900000,
+      "deployed_inr": 0,
+      "open_risk_inr": null,
+      "note": "Sizing withheld: hard limits are unapproved."
+    },
+    "sizing_status": "withheld"
+  },
+  "evidence": [],
+  "contradictions": [],
+  "uncertainties": ["Synthetic fixture only; no live data was used."],
+  "data_quality": {
+    "sources": [
+      {
+        "source_id": "SRC-FIXTURE",
+        "kind": "fixture",
+        "freshness": "current",
+        "last_session": "2025-01-06",
+        "row_count": 1,
+        "validation": "pass",
+        "warnings": []
+      }
+    ],
+    "overall": "pass"
+  },
+  "next_actions": [
+    "Approve numeric risk limits in config/risk_limits.json (later stage)."
+  ]
+}

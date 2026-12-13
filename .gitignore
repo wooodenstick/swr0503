@@ -1,0 +1,20 @@
+# Generated reports
+runs/
+*.report.json
+*.report.md
+
+# Real market data dropped locally (never commit licensed/real data)
+data/incoming/*
+!data/incoming/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

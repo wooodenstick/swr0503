@@ -1,0 +1,2 @@
+# Drop real NSE/BSE end-of-day OHLCV CSV files here (gitignored).
+# The CSV adapter reads documented files only; see data/README.md (later stage).
